@@ -9747,6 +9747,60 @@
 			"entityId": 143,
 			"allocations": [
 				{
+					"key": "allocation-211843",
+					"startAt": "2026-11-30T19:29:13.708Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "drowsy-drifting-dormice-211843-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "drowsy-drifting-dormice-211843-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 8000
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "treatment",
+							"shards": [
+								{
+									"salt": "drowsy-drifting-dormice-211843-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "drowsy-drifting-dormice-211843-split",
+									"ranges": [
+										{
+											"start": 8000,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
 					"key": "allocation-193868",
 					"startAt": "2026-10-27T21:17:42.104Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
@@ -11294,14 +11348,15 @@
 				},
 				{
 					"key": "allocation-134650",
-					"startAt": "2026-11-25T19:35:11.198Z",
+					"startAt": "2026-11-30T17:45:37.682Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
 							"conditions": [
 								{
 									"value": [
-										"1610348114"
+										"1610348114",
+										"1498269775"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -18821,14 +18876,15 @@
 			"allocations": [
 				{
 					"key": "allocation-208242",
-					"startAt": "2026-11-20T17:30:37.153Z",
+					"startAt": "2026-11-30T15:24:07.001Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
 							"conditions": [
 								{
 									"value": [
-										"1491242471"
+										"1491242471",
+										"1491251634"
 									],
 									"operator": "ONE_OF",
 									"attribute": "id"
@@ -21695,7 +21751,7 @@
 				},
 				"epl-valorant-stream-a-ween": {
 					"key": "epl-valorant-stream-a-ween",
-					"value": "[\n  {\n    \"slug\": \"twitchcon-2026\",\n    \"position\": 0\n  },  \n  {\n    \"slug\": \"shopping-2026\",\n    \"position\": 12\n  }\n]"
+					"value": "[\n  {\n    \"slug\": \"season-of-give\",\n    \"position\": 1\n  },  \n  {\n    \"slug\": \"shopping-2026\",\n    \"position\": 12\n  }\n]"
 				},
 				"valorant-epl-stream-a-ween": {
 					"key": "valorant-epl-stream-a-ween",
@@ -25644,7 +25700,29 @@
 			"allocations": [
 				{
 					"key": "allocation-179792",
-					"startAt": "2026-11-28T02:00:00.000Z",
+					"startAt": "2026-11-30T13:00:00.000Z",
+					"endAt": "2026-12-01T02:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "treatment",
+							"shards": [
+								{
+									"salt": "shopping_topnav-179792-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-179792",
+					"startAt": "2026-12-01T02:00:00.000Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
