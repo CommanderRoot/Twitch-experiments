@@ -830,34 +830,15 @@
 			"entityId": 143,
 			"allocations": [
 				{
-					"key": "allocation-121142",
-					"startAt": "2026-05-26T21:09:50.206Z",
+					"key": "allocation-212777",
+					"startAt": "2026-12-01T19:06:50.381Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"US",
-										"BR",
-										"MX",
-										"NL",
-										"SE",
-										"GB",
-										"UK"
-									],
-									"operator": "ONE_OF",
-									"attribute": "country"
-								}
-							]
-						}
-					],
 					"splits": [
 						{
 							"variationKey": "banner-callout-one-click",
 							"shards": [
 								{
-									"salt": "Elevate-Prime-2026-121142-split",
+									"salt": "Elevate-Prime-2026-212777-split",
 									"ranges": [
 										{
 											"start": 0,
@@ -936,41 +917,6 @@
 			"totalShards": 10000,
 			"entityId": 143,
 			"allocations": [
-				{
-					"key": "allocation-182385",
-					"startAt": "2026-10-08T20:47:02.816Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"800432929"
-									],
-									"operator": "ONE_OF",
-									"attribute": "id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "empty-string",
-							"shards": [
-								{
-									"salt": "Emote-Leveling-Opt-Out-Campaign-ID-182385-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
 				{
 					"key": "allocation-182370",
 					"startAt": "2026-10-08T20:25:08.625Z",
@@ -7804,14 +7750,16 @@
 			"allocations": [
 				{
 					"key": "allocation-209259",
-					"startAt": "2026-11-23T21:14:54.274Z",
+					"startAt": "2026-12-01T19:25:51.047Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
 							"conditions": [
 								{
 									"value": [
-										"698847696"
+										"698847696",
+										"698192450",
+										"184650462"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -13319,6 +13267,68 @@
 				{
 					"key": "allocation-174998",
 					"startAt": "2026-09-24T23:34:14.879Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"host-trains-merged-chat": {
+			"key": "host-trains-merged-chat",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-212786",
+					"startAt": "2026-12-01T19:17:38.561Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"host-trains-train-mode": {
+			"key": "host-trains-train-mode",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-212700",
+					"startAt": "2026-12-01T19:02:06.995Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
@@ -26319,6 +26329,41 @@
 					"splits": [
 						{
 							"variationKey": "true",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"shouts-ocp-shelf": {
+			"key": "shouts-ocp-shelf",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"control": {
+					"key": "control",
+					"value": "control"
+				},
+				"position_1": {
+					"key": "position_1",
+					"value": "position_1"
+				},
+				"position_2": {
+					"key": "position_2",
+					"value": "position_2"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-212824",
+					"startAt": "2026-12-01T19:51:49.270Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
 							"shards": []
 						}
 					],
