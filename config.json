@@ -2987,6 +2987,74 @@
 				}
 			]
 		},
+		"agency-talent-payouts-ui": {
+			"key": "agency-talent-payouts-ui",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-212109",
+					"startAt": "2026-12-01T04:49:15.795Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"1612150190",
+										"1612150022",
+										"1613211566"
+									],
+									"operator": "ONE_OF",
+									"attribute": "user_id"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "agency-talent-payouts-ui-212109-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-202898",
+					"startAt": "2026-11-12T08:00:09.925Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"am_baseline_enabled": {
 			"key": "am_baseline_enabled",
 			"enabled": true,
@@ -32244,7 +32312,7 @@
 			"allocations": [
 				{
 					"key": "allocation-189707",
-					"startAt": "2026-11-24T23:32:35.140Z",
+					"startAt": "2026-12-01T04:31:24.745Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -32260,7 +32328,6 @@
 										"1534168373",
 										"49424513",
 										"1516129474",
-										"669163175",
 										"1607989008",
 										"606474700",
 										"190111510",
