@@ -883,43 +883,8 @@
 			"entityId": 145,
 			"allocations": [
 				{
-					"key": "allocation-212887",
-					"startAt": "2026-12-01T21:04:32.534Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"800432929"
-									],
-									"operator": "ONE_OF",
-									"attribute": "id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "true",
-							"shards": [
-								{
-									"salt": "Emote-Leveling-Alpha-Collection-Notice-212887-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
 					"key": "allocation-212903",
-					"startAt": "2026-12-01T21:21:53.927Z",
+					"startAt": "2026-12-02T14:20:13.420Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -985,7 +950,7 @@
 					],
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": [
 								{
 									"salt": "Emote-Leveling-Alpha-Collection-Notice-212903-split",
@@ -1003,7 +968,7 @@
 				},
 				{
 					"key": "allocation-212904",
-					"startAt": "2026-12-01T21:23:30.399Z",
+					"startAt": "2026-12-02T14:20:32.493Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -1056,7 +1021,7 @@
 					],
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": [
 								{
 									"salt": "Emote-Leveling-Alpha-Collection-Notice-212904-split",
@@ -1113,7 +1078,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "empty-string",
+							"variationKey": "90e9f167-1d71-4791-b021-0ac27b1a6e2f",
 							"shards": []
 						}
 					],
@@ -1201,7 +1166,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "Off",
+							"variationKey": "2026-12-02T16:00:00.000Z",
 							"shards": []
 						}
 					],
