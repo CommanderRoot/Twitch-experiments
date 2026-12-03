@@ -6871,7 +6871,7 @@
 			"allocations": [
 				{
 					"key": "allocation-186980",
-					"startAt": "2026-11-18T20:23:10.779Z",
+					"startAt": "2026-12-02T21:35:39.273Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -6900,15 +6900,6 @@
 							"variationKey": "true",
 							"shards": [
 								{
-									"salt": "commerce-indicators-SECBD-186980-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 0
-										}
-									]
-								},
-								{
 									"salt": "commerce-indicators-SECBD-186980-split",
 									"ranges": [
 										{
@@ -6922,15 +6913,6 @@
 						{
 							"variationKey": "false",
 							"shards": [
-								{
-									"salt": "commerce-indicators-SECBD-186980-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 0
-										}
-									]
-								},
 								{
 									"salt": "commerce-indicators-SECBD-186980-split",
 									"ranges": [
@@ -7908,8 +7890,8 @@
 			"entityId": 143,
 			"allocations": [
 				{
-					"key": "allocation-209259",
-					"startAt": "2026-12-01T19:25:51.047Z",
+					"key": "allocation-213853",
+					"startAt": "2026-12-02T21:34:40.536Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -7931,41 +7913,24 @@
 							"variationKey": "true",
 							"shards": [
 								{
-									"salt": "creator-profile-setup-209259-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
-					"key": "allocation-209266",
-					"startAt": "2026-11-23T21:19:54.936Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"splits": [
-						{
-							"variationKey": "true",
-							"shards": [
-								{
-									"salt": "creator-profile-setup-209266-traffic",
+									"salt": "creator-profile-setup-213853-split",
 									"ranges": [
 										{
 											"start": 0,
 											"end": 5000
 										}
 									]
-								},
+								}
+							]
+						},
+						{
+							"variationKey": "false",
+							"shards": [
 								{
-									"salt": "creator-profile-setup-209266-split",
+									"salt": "creator-profile-setup-213853-split",
 									"ranges": [
 										{
-											"start": 0,
+											"start": 5000,
 											"end": 10000
 										}
 									]
@@ -7973,7 +7938,7 @@
 							]
 						}
 					],
-					"doLog": false
+					"doLog": true
 				},
 				{
 					"key": "allocation-201285",
@@ -11930,14 +11895,16 @@
 			"allocations": [
 				{
 					"key": "allocation-201101",
-					"startAt": "2026-11-09T20:31:51.528Z",
+					"startAt": "2026-12-02T18:08:40.717Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
 							"conditions": [
 								{
 									"value": [
-										"597493823"
+										"597493823",
+										"812422938",
+										"1452839365"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -13358,7 +13325,7 @@
 			"allocations": [
 				{
 					"key": "allocation-177162",
-					"startAt": "2026-11-14T21:02:21.331Z",
+					"startAt": "2026-12-02T17:57:01.011Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -13375,7 +13342,8 @@
 										"941199283",
 										"785596802",
 										"273386047",
-										"971240584"
+										"971240584",
+										"932570484"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -26632,6 +26600,41 @@
 			"entityId": 145,
 			"allocations": [
 				{
+					"key": "allocation-213926",
+					"startAt": "2026-12-02T22:39:51.823Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"804921426"
+									],
+									"operator": "ONE_OF",
+									"attribute": "user_id"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "shouts-upcapped-r-and-m-213926-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
 					"key": "allocation-209866",
 					"startAt": "2026-11-24T17:59:45.862Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
@@ -30788,6 +30791,91 @@
 				}
 			]
 		},
+		"ssai_vod_instream": {
+			"key": "ssai_vod_instream",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"control": {
+					"key": "control",
+					"value": "control"
+				},
+				"treatment": {
+					"key": "treatment",
+					"value": "treatment"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 144,
+			"allocations": [
+				{
+					"key": "allocation-213546",
+					"startAt": "2026-12-02T17:49:33.809Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "ssai_vod_instream-213546-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ssai_vod_instream-213546-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "treatment",
+							"shards": [
+								{
+									"salt": "ssai_vod_instream-213546-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ssai_vod_instream-213546-split",
+									"ranges": [
+										{
+											"start": 5000,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
+					"key": "allocation-213543",
+					"startAt": "2026-12-02T17:48:40.341Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"stream-events-UL-gate": {
 			"key": "stream-events-UL-gate",
 			"enabled": true,
@@ -31617,14 +31705,14 @@
 				},
 				{
 					"key": "allocation-212015",
-					"startAt": "2026-12-02T00:43:23.918Z",
+					"startAt": "2026-12-02T23:59:05.210Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
 							"conditions": [
 								{
 									"value": [
-										"1615350885"
+										"1516129474"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -32503,6 +32591,37 @@
 					"splits": [
 						{
 							"variationKey": "turbo-signup-upsell",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"twilight-ext-more-anchors": {
+			"key": "twilight-ext-more-anchors",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 145,
+			"allocations": [
+				{
+					"key": "allocation-213824",
+					"startAt": "2026-12-02T21:05:21.310Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
 							"shards": []
 						}
 					],
