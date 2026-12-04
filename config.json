@@ -23052,7 +23052,7 @@
 			"allocations": [
 				{
 					"key": "allocation-215037",
-					"startAt": "2026-12-04T18:20:17.711Z",
+					"startAt": "2026-12-04T19:06:21.439Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
@@ -23063,7 +23063,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 100
+											"end": 1000
 										}
 									]
 								},
@@ -28201,6 +28201,10 @@
 				"got2b-112326": {
 					"key": "got2b-112326",
 					"value": "{\n  \"asin\": \"\",\n  \"asins\": [\n    \"B000142OC2\",\n    \"B0FNYCL7HH\",\n    \"B0036RFMCA\",\n    \"B0D9KV2KHH\",\n    \"B002CB56SG\",\n    \"B08W24PYQS\"\n  ],\n  \"tracking_id\": {}\n}"
+				},
+				"sandisk-12-2026": {
+					"key": "sandisk-12-2026",
+					"value": "{\"asins\": [\"B0DTQ35NH6\",\"B0GRWN18WL\",\"B0GK1M1N4V\",\"B0GJDLQV1N\",\"B07QD6R5L7\",\"B0HF2NNDQ2\",\"B0GHY9WB4F\"], \"tracking_id\": {}}"
 				}
 			},
 			"totalShards": 10000,
@@ -30201,6 +30205,62 @@
 							"shards": [
 								{
 									"salt": "sponsored_shopping_release-209103-split",
+									"ranges": [
+										{
+											"start": 1,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
+					"key": "allocation-215101",
+					"startAt": "2026-12-04T19:48:46.532Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"campaign.3MNn4wtRO2di8NU2ccGx29Je7hD"
+									],
+									"operator": "ONE_OF",
+									"attribute": "campaign_id"
+								},
+								{
+									"value": [
+										"US"
+									],
+									"operator": "ONE_OF",
+									"attribute": "marketplace"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "sponsored_shopping_release-215101-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 1
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "sandisk-12-2026",
+							"shards": [
+								{
+									"salt": "sponsored_shopping_release-215101-split",
 									"ranges": [
 										{
 											"start": 1,
