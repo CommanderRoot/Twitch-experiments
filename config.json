@@ -5027,6 +5027,37 @@
 				}
 			]
 		},
+		"bonus-round-2026-end-date": {
+			"key": "bonus-round-2026-end-date",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"control": {
+					"key": "control",
+					"value": "control"
+				},
+				"2027-01-01T07:59:00Z": {
+					"key": "2027-01-01T07:59:00Z",
+					"value": "2027-01-01T07:59:00Z"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-215025",
+					"startAt": "2026-12-04T18:01:50.575Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"br-address-compliance": {
 			"key": "br-address-compliance",
 			"enabled": true,
@@ -18929,12 +18960,21 @@
 				},
 				{
 					"key": "allocation-169517",
-					"startAt": "2026-11-02T18:45:26.658Z",
+					"startAt": "2026-12-04T18:04:02.339Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "address-tax-classification",
 							"shards": [
+								{
+									"salt": "onboarding-address-collection-169517-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
 								{
 									"salt": "onboarding-address-collection-169517-split",
 									"ranges": [
@@ -18949,6 +18989,15 @@
 						{
 							"variationKey": "control",
 							"shards": [
+								{
+									"salt": "onboarding-address-collection-169517-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
 								{
 									"salt": "onboarding-address-collection-169517-split",
 									"ranges": [
@@ -18969,7 +19018,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "address",
+							"variationKey": "address-tax-classification",
 							"shards": []
 						}
 					],
@@ -23001,6 +23050,37 @@
 			"totalShards": 10000,
 			"entityId": 143,
 			"allocations": [
+				{
+					"key": "allocation-215037",
+					"startAt": "2026-12-04T18:20:17.711Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recalibrate-commence-215037-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 100
+										}
+									]
+								},
+								{
+									"salt": "recalibrate-commence-215037-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
 				{
 					"key": "allocation-207501",
 					"startAt": "2026-11-19T16:44:25.076Z",
