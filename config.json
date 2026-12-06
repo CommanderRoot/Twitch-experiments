@@ -20359,6 +20359,76 @@
 				}
 			]
 		},
+		"payability-limit5-check": {
+			"key": "payability-limit5-check",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"off": {
+					"key": "off",
+					"value": "off"
+				},
+				"shadow": {
+					"key": "shadow",
+					"value": "shadow"
+				},
+				"enforce": {
+					"key": "enforce",
+					"value": "enforce"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-215460",
+					"startAt": "2026-12-06T17:41:48.577Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"1615859064"
+									],
+									"operator": "ONE_OF",
+									"attribute": "user_id"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "enforce",
+							"shards": [
+								{
+									"salt": "payability-limit5-check-215460-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-215450",
+					"startAt": "2026-12-06T17:40:13.678Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "shadow",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"payout_plus_grant_onboarding_prompt": {
 			"key": "payout_plus_grant_onboarding_prompt",
 			"enabled": true,
