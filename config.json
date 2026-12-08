@@ -9618,7 +9618,7 @@
 			"allocations": [
 				{
 					"key": "allocation-206989",
-					"startAt": "2026-12-05T21:19:56.157Z",
+					"startAt": "2026-12-07T19:13:37.619Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -9630,7 +9630,9 @@
 										"400095832",
 										"228281745",
 										"794533290",
-										"426473626"
+										"426473626",
+										"1604148984",
+										"586612965"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -11977,16 +11979,16 @@
 			"allocations": [
 				{
 					"key": "allocation-201101",
-					"startAt": "2026-12-02T18:08:40.717Z",
+					"startAt": "2026-12-07T20:34:59.569Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
 							"conditions": [
 								{
 									"value": [
-										"597493823",
 										"812422938",
-										"1452839365"
+										"1452839365",
+										"597493823"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -13407,7 +13409,7 @@
 			"allocations": [
 				{
 					"key": "allocation-177162",
-					"startAt": "2026-12-02T17:57:01.011Z",
+					"startAt": "2026-12-07T23:53:35.291Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -13425,7 +13427,8 @@
 										"785596802",
 										"273386047",
 										"971240584",
-										"932570484"
+										"932570484",
+										"270954519"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -15110,6 +15113,28 @@
 			"totalShards": 10000,
 			"entityId": 143,
 			"allocations": [
+				{
+					"key": "allocation-215905",
+					"startAt": "2026-12-07T19:38:32.512Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "latest-videos-above-recs-following-215905-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
 				{
 					"key": "allocation-209452",
 					"startAt": "2026-11-24T01:39:02.995Z",
@@ -21754,21 +21779,12 @@
 				},
 				{
 					"key": "allocation-214685",
-					"startAt": "2026-12-04T23:31:46.466Z",
+					"startAt": "2026-12-07T20:29:39.669Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "control",
 							"shards": [
-								{
-									"salt": "portrait-clip-grid-214685-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 1000
-										}
-									]
-								},
 								{
 									"salt": "portrait-clip-grid-214685-split",
 									"ranges": [
@@ -21783,15 +21799,6 @@
 						{
 							"variationKey": "treatment",
 							"shards": [
-								{
-									"salt": "portrait-clip-grid-214685-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 1000
-										}
-									]
-								},
 								{
 									"salt": "portrait-clip-grid-214685-split",
 									"ranges": [
@@ -26032,6 +26039,37 @@
 					"splits": [
 						{
 							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"season-of-give-glitch-2026": {
+			"key": "season-of-give-glitch-2026",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"control": {
+					"key": "control",
+					"value": "control"
+				},
+				"treatment": {
+					"key": "treatment",
+					"value": "treatment"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 144,
+			"allocations": [
+				{
+					"key": "allocation-213583",
+					"startAt": "2026-12-02T18:07:25.180Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "treatment",
 							"shards": []
 						}
 					],
@@ -31356,6 +31394,41 @@
 					"doLog": true
 				},
 				{
+					"key": "allocation-215965",
+					"startAt": "2026-12-07T21:10:17.569Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"785596802"
+									],
+									"operator": "ONE_OF",
+									"attribute": "user_id"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "treatment",
+							"shards": [
+								{
+									"salt": "ssai_vod_instream-215965-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
 					"key": "allocation-213543",
 					"startAt": "2026-12-02T17:48:40.341Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
@@ -32212,147 +32285,6 @@
 			"entityId": 143,
 			"allocations": [
 				{
-					"key": "allocation-201263",
-					"startAt": "2026-12-04T22:30:17.709Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"1513918890",
-										"823168817"
-									],
-									"operator": "ONE_OF",
-									"attribute": "user_id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "3d_30c",
-							"shards": [
-								{
-									"salt": "targeted_promo_turbo_discount_v2-201263-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
-					"key": "allocation-212015",
-					"startAt": "2026-12-03T00:32:24.104Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"1615350885"
-									],
-									"operator": "ONE_OF",
-									"attribute": "user_id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "7d_30c",
-							"shards": [
-								{
-									"salt": "targeted_promo_turbo_discount_v2-212015-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
-					"key": "allocation-212018",
-					"startAt": "2026-12-02T00:43:39.400Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"1615358061"
-									],
-									"operator": "ONE_OF",
-									"attribute": "user_id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "3d_90c",
-							"shards": [
-								{
-									"salt": "targeted_promo_turbo_discount_v2-212018-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
-					"key": "allocation-212025",
-					"startAt": "2026-12-02T00:43:49.284Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"1615358207"
-									],
-									"operator": "ONE_OF",
-									"attribute": "user_id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "7d_90c",
-							"shards": [
-								{
-									"salt": "targeted_promo_turbo_discount_v2-212025-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
 					"key": "allocation-213041",
 					"startAt": "2026-12-02T00:17:01.156Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
@@ -32375,15 +32307,15 @@
 					"doLog": false
 				},
 				{
-					"key": "allocation-201257-holdout-promotion_holdout",
-					"startAt": "2026-12-03T18:54:06.032Z",
+					"key": "allocation-215907-holdout-promotion_holdout",
+					"startAt": "2026-12-07T19:48:19.596Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "control",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 0,
@@ -32406,7 +32338,7 @@
 							"variationKey": "control",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 2500,
@@ -32429,7 +32361,7 @@
 							"variationKey": "control",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 5000,
@@ -32452,7 +32384,7 @@
 							"variationKey": "control",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 7500,
@@ -32475,15 +32407,15 @@
 					"doLog": true
 				},
 				{
-					"key": "allocation-201257",
-					"startAt": "2026-12-03T18:54:06.032Z",
+					"key": "allocation-215907",
+					"startAt": "2026-12-07T19:48:19.596Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "3d_30c",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 0,
@@ -32497,7 +32429,7 @@
 							"variationKey": "7d_30c",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 2500,
@@ -32511,7 +32443,7 @@
 							"variationKey": "3d_90c",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 5000,
@@ -32525,7 +32457,7 @@
 							"variationKey": "7d_90c",
 							"shards": [
 								{
-									"salt": "targeted_promo_turbo_discount_v2-201257-split",
+									"salt": "targeted_promo_turbo_discount_v2-215907-split",
 									"ranges": [
 										{
 											"start": 7500,
@@ -34734,21 +34666,12 @@
 				},
 				{
 					"key": "allocation-195950",
-					"startAt": "2026-12-04T23:31:39.933Z",
+					"startAt": "2026-12-07T20:29:33.836Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "control",
 							"shards": [
-								{
-									"salt": "web-clips-feed-195950-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 1000
-										}
-									]
-								},
 								{
 									"salt": "web-clips-feed-195950-split",
 									"ranges": [
@@ -34763,15 +34686,6 @@
 						{
 							"variationKey": "treatment",
 							"shards": [
-								{
-									"salt": "web-clips-feed-195950-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 1000
-										}
-									]
-								},
 								{
 									"salt": "web-clips-feed-195950-split",
 									"ranges": [
@@ -35778,6 +35692,257 @@
 					"splits": [
 						{
 							"variationKey": "true",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"ws-redwood-crab": {
+			"key": "ws-redwood-crab",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"control": {
+					"key": "control",
+					"value": "control"
+				},
+				"treatmentA": {
+					"key": "treatmentA",
+					"value": "treatmentA"
+				},
+				"treatmentB": {
+					"key": "treatmentB",
+					"value": "treatmentB"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-215215",
+					"startAt": "2026-12-04T22:23:38.275Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"94927194"
+									],
+									"operator": "ONE_OF",
+									"attribute": "user_id"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "treatmentB",
+							"shards": [
+								{
+									"salt": "ws-redwood-crab-215215-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-207133-holdout-viewer-progression-2026",
+					"startAt": "2026-12-07T20:01:20.929Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "ws-redwood-crab-207133-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ws-redwood-crab-207133-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 3333
+										}
+									]
+								},
+								{
+									"salt": "viewer-progression-2026-holdout-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 700
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "ws-redwood-crab-207133-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ws-redwood-crab-207133-split",
+									"ranges": [
+										{
+											"start": 3333,
+											"end": 6666
+										}
+									]
+								},
+								{
+									"salt": "viewer-progression-2026-holdout-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 700
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "ws-redwood-crab-207133-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ws-redwood-crab-207133-split",
+									"ranges": [
+										{
+											"start": 6666,
+											"end": 10000
+										}
+									]
+								},
+								{
+									"salt": "viewer-progression-2026-holdout-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 700
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
+					"key": "allocation-207133",
+					"startAt": "2026-12-07T20:01:20.929Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "ws-redwood-crab-207133-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ws-redwood-crab-207133-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 3333
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "treatmentA",
+							"shards": [
+								{
+									"salt": "ws-redwood-crab-207133-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ws-redwood-crab-207133-split",
+									"ranges": [
+										{
+											"start": 3333,
+											"end": 6666
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "treatmentB",
+							"shards": [
+								{
+									"salt": "ws-redwood-crab-207133-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "ws-redwood-crab-207133-split",
+									"ranges": [
+										{
+											"start": 6666,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
+					"key": "allocation-207129",
+					"startAt": "2026-11-18T23:26:26.286Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
 							"shards": []
 						}
 					],
