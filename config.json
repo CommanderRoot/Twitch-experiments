@@ -7002,6 +7002,41 @@
 			"entityId": 144,
 			"allocations": [
 				{
+					"key": "allocation-216171",
+					"startAt": "2026-12-08T03:15:44.672Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"e4344d4e437b4ac6bc6b40ce21b93386"
+									],
+									"operator": "ONE_OF",
+									"attribute": "device_id"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "clip-watch-duration-tracking-216171-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
 					"key": "allocation-184964",
 					"startAt": "2026-10-14T18:53:19.628Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
