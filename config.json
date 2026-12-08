@@ -255,7 +255,7 @@
 			"allocations": [
 				{
 					"key": "allocation-215242",
-					"startAt": "2026-12-04T23:33:00.009Z",
+					"startAt": "2026-12-08T22:23:15.620Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -9458,7 +9458,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
@@ -9699,7 +9699,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
@@ -9885,7 +9885,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
@@ -12037,6 +12037,37 @@
 							"shards": [
 								{
 									"salt": "germany-e-invoicing-201101-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-216475",
+					"startAt": "2026-12-08T21:22:43.104Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "treatment",
+							"shards": [
+								{
+									"salt": "germany-e-invoicing-216475-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								},
+								{
+									"salt": "germany-e-invoicing-216475-split",
 									"ranges": [
 										{
 											"start": 0,
@@ -14891,7 +14922,7 @@
 			"allocations": [
 				{
 					"key": "allocation-45890",
-					"startAt": "2026-12-07T17:19:42.173Z",
+					"startAt": "2026-12-08T18:47:42.080Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -14915,7 +14946,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 9500
+											"end": 5000
 										}
 									]
 								}
@@ -14928,7 +14959,7 @@
 									"salt": "ivs-player-core-distribution-45890-split",
 									"ranges": [
 										{
-											"start": 9500,
+											"start": 5000,
 											"end": 10000
 										}
 									]
@@ -17965,6 +17996,10 @@
 				"prodschedule3": {
 					"key": "prodschedule3",
 					"value": "{\"schedule\": [[\"139251406\", 1795816800, 1795842000],[\"63000646\", 1795816800, 1795842000]]}"
+				},
+				"prodschedule4": {
+					"key": "prodschedule4",
+					"value": "{\n  \"schedule\": [\n    [\n      \"1019733647\",\n      1796767200,\n      1796792400\n    ],\n    [\n      \"672238954\",\n      1796767200,\n      1796792400\n    ],\n    [\n      \"39724467\",\n      1796767200,\n      1796792400\n    ],\n    [\n      \"122888997\",\n      1796767200,\n      1796792400\n    ]\n  ]\n}\n"
 				}
 			},
 			"totalShards": 10000,
@@ -17976,7 +18011,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "prodschedule3",
+							"variationKey": "prodschedule4",
 							"shards": []
 						}
 					],
@@ -30792,7 +30827,7 @@
 				},
 				{
 					"key": "allocation-159346",
-					"startAt": "2026-12-01T16:11:17.756Z",
+					"startAt": "2026-12-08T18:57:20.838Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -30802,7 +30837,9 @@
 										"156218233",
 										"1471972613",
 										"132254961",
-										"1613531426"
+										"1613531426",
+										"556796261",
+										"1615388325"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -30907,7 +30944,7 @@
 			"allocations": [
 				{
 					"key": "allocation-160890",
-					"startAt": "2026-12-01T16:12:09.538Z",
+					"startAt": "2026-12-08T18:57:45.215Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -30921,7 +30958,9 @@
 										"1470079869",
 										"478423395",
 										"132254961",
-										"1613531426"
+										"1613531426",
+										"556796261",
+										"1615388325"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -31023,7 +31062,7 @@
 				},
 				{
 					"key": "allocation-170025",
-					"startAt": "2026-12-01T16:11:43.523Z",
+					"startAt": "2026-12-08T18:57:34.925Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -31032,7 +31071,9 @@
 									"value": [
 										"1471972613",
 										"132254961",
-										"1613531426"
+										"1613531426",
+										"556796261",
+										"1615388325"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -31091,7 +31132,7 @@
 			"allocations": [
 				{
 					"key": "allocation-192766",
-					"startAt": "2026-11-10T19:19:06.508Z",
+					"startAt": "2026-12-08T18:59:24.722Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -31102,7 +31143,9 @@
 										"1478260908",
 										"1470079869",
 										"478423395",
-										"132254961"
+										"132254961",
+										"556796261",
+										"1615388325"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -33737,6 +33780,37 @@
 				{
 					"key": "allocation-201852",
 					"startAt": "2026-11-10T18:18:46.555Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"twilight_sub_free_trial_dashboard_search": {
+			"key": "twilight_sub_free_trial_dashboard_search",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-214617",
+					"startAt": "2026-12-03T22:12:50.946Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
