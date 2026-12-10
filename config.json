@@ -7037,6 +7037,60 @@
 					"doLog": false
 				},
 				{
+					"key": "allocation-217651",
+					"startAt": "2026-12-09T22:51:38.927Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "clip-watch-duration-tracking-217651-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 2000
+										}
+									]
+								},
+								{
+									"salt": "clip-watch-duration-tracking-217651-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "false",
+							"shards": [
+								{
+									"salt": "clip-watch-duration-tracking-217651-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 2000
+										}
+									]
+								},
+								{
+									"salt": "clip-watch-duration-tracking-217651-split",
+									"ranges": [
+										{
+											"start": 5000,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
 					"key": "allocation-184964",
 					"startAt": "2026-10-14T18:53:19.628Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
@@ -13612,7 +13666,7 @@
 			"allocations": [
 				{
 					"key": "allocation-177162",
-					"startAt": "2026-12-07T23:53:35.291Z",
+					"startAt": "2026-12-10T00:06:16.133Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -13631,7 +13685,10 @@
 										"273386047",
 										"971240584",
 										"932570484",
-										"270954519"
+										"270954519",
+										"1502105656",
+										"1509789065",
+										"1613658498"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -27324,6 +27381,37 @@
 				}
 			]
 		},
+		"shouts-regulars-copy": {
+			"key": "shouts-regulars-copy",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-217776",
+					"startAt": "2026-12-10T04:20:29.700Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"shouts-upcapped-r-and-m": {
 			"key": "shouts-upcapped-r-and-m",
 			"enabled": true,
@@ -30997,7 +31085,7 @@
 			"variations": {
 				"control": {
 					"key": "control",
-					"value": "{\n  \"productSlug\": \"recaps\",\n  \"campaignSettings\": {\n    \"campaign.3NFJz6dY8qUja4eIzjCOj87iceJ\": { \"minimumClips\": 3 },\n    \"campaign.3NFK7OrqQdevEN9Xmk5NQnFbSy0\": { \"minimumClips\": 3 }\n  }\n}"
+					"value": "{\n  \"productSlug\": \"recaps\",\n  \"campaignSettings\": {\n    \"campaign.3NFJz6dY8qUja4eIzjCOj87iceJ\": { \"minimumClips\": 5 },\n    \"campaign.3NFK7OrqQdevEN9Xmk5NQnFbSy0\": { \"minimumClips\": 6 }\n  }\n}"
 				}
 			},
 			"totalShards": 10000,
@@ -31090,7 +31178,7 @@
 				},
 				{
 					"key": "allocation-159346",
-					"startAt": "2026-12-08T18:57:20.838Z",
+					"startAt": "2026-12-09T23:43:07.778Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -31102,7 +31190,10 @@
 										"132254961",
 										"1613531426",
 										"556796261",
-										"1615388325"
+										"585973583",
+										"30917811",
+										"182144693",
+										"31239503"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -31207,7 +31298,7 @@
 			"allocations": [
 				{
 					"key": "allocation-160890",
-					"startAt": "2026-12-08T18:57:45.215Z",
+					"startAt": "2026-12-09T23:57:51.865Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -31223,7 +31314,12 @@
 										"132254961",
 										"1613531426",
 										"556796261",
-										"1615388325"
+										"1615388325",
+										"156218233",
+										"31239503",
+										"585973583",
+										"30917811",
+										"182144693"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -31325,7 +31421,7 @@
 				},
 				{
 					"key": "allocation-170025",
-					"startAt": "2026-12-08T18:57:34.925Z",
+					"startAt": "2026-12-09T23:51:25.302Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -31336,7 +31432,12 @@
 										"132254961",
 										"1613531426",
 										"556796261",
-										"1615388325"
+										"1615388325",
+										"585973583",
+										"30917811",
+										"182144693",
+										"31239503",
+										"156218233"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
