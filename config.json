@@ -7450,7 +7450,7 @@
 			"allocations": [
 				{
 					"key": "allocation-186981",
-					"startAt": "2026-11-18T22:10:45.926Z",
+					"startAt": "2026-12-11T02:01:31.615Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
@@ -7461,7 +7461,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 0
+											"end": 1000
 										}
 									]
 								},
@@ -17414,7 +17414,7 @@
 			"allocations": [
 				{
 					"key": "allocation-217422",
-					"startAt": "2026-12-09T19:17:53.546Z",
+					"startAt": "2026-12-10T22:29:49.248Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -17422,7 +17422,8 @@
 								{
 									"value": [
 										"48276979",
-										"1379489662"
+										"1379489662",
+										"657402127"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -23837,6 +23838,68 @@
 				{
 					"key": "allocation-207501",
 					"startAt": "2026-11-19T16:44:25.076Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"recap-sponsorship-nudges": {
+			"key": "recap-sponsorship-nudges",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-214680",
+					"startAt": "2026-12-04T01:07:30.844Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"recap-sponsorship-nudges-show-pay": {
+			"key": "recap-sponsorship-nudges-show-pay",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-218570",
+					"startAt": "2026-12-10T23:47:55.645Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
@@ -31339,7 +31402,7 @@
 			"variations": {
 				"control": {
 					"key": "control",
-					"value": "{\n  \"productSlug\": \"recaps\",\n  \"campaignSettings\": {\n    \"campaign.3NFJz6dY8qUja4eIzjCOj87iceJ\": { \"minimumClips\": 5 },\n    \"campaign.3NFK7OrqQdevEN9Xmk5NQnFbSy0\": { \"minimumClips\": 6 },\n    \"campaign.3NGo0H9gKQchFWUoMysegmnNyyz\": { },\n    \"campaign.3NGo9ZiTmq7vRvRIocLZO1PcWH4\": { \"minimumClips\": 5 }\n  }\n}"
+					"value": "{\n  \"productSlug\": \"recaps\",\n  \"campaignSettings\": {\n    \"campaign.3NFJz6dY8qUja4eIzjCOj87iceJ\": { \"minimumClips\": 5 },\n    \"campaign.3NFK7OrqQdevEN9Xmk5NQnFbSy0\": { \"minimumClips\": 6 },\n    \"campaign.3NGo0H9gKQchFWUoMysegmnNyyz\": { },\n    \"campaign.3NGo9ZiTmq7vRvRIocLZO1PcWH4\": { \"minimumClips\": 5 },\n    \"campaign.3NGo0H9gKQchFWUoMysegmnNyyz\": { \"minimumClips\": 4 },\n    \"campaign.3NIiMk8mZynTRm4cqrFy9a9gDpv\": { \"minimumClips\": 3 }\n  }\n}"
 				}
 			},
 			"totalShards": 10000,
