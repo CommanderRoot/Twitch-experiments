@@ -5358,6 +5358,37 @@
 				}
 			]
 		},
+		"bonus-round-2026-show-condensed-promo": {
+			"key": "bonus-round-2026-show-condensed-promo",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-219517",
+					"startAt": "2026-12-12T00:41:09.229Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"br-address-compliance": {
 			"key": "br-address-compliance",
 			"enabled": true,
@@ -13997,7 +14028,7 @@
 			"allocations": [
 				{
 					"key": "allocation-177162",
-					"startAt": "2026-12-10T11:51:33.721Z",
+					"startAt": "2026-12-11T21:30:14.449Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -14022,7 +14053,8 @@
 										"1613658498",
 										"1457710651",
 										"1535788722",
-										"1535788665"
+										"1535788665",
+										"1527620137"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -18608,6 +18640,10 @@
 				"prodschedule4": {
 					"key": "prodschedule4",
 					"value": "{\n  \"schedule\": [\n    [\n      \"1019733647\",\n      1796767200,\n      1796792400\n    ],\n    [\n      \"672238954\",\n      1796767200,\n      1796792400\n    ],\n    [\n      \"39724467\",\n      1796767200,\n      1796792400\n    ],\n    [\n      \"122888997\",\n      1796767200,\n      1796792400\n    ]\n  ]\n}\n"
+				},
+				"prodschedule5": {
+					"key": "prodschedule5",
+					"value": "{\n  \"schedule\": [\n    [\n      \"90222258\",\n      1797031260,\n      1797055200\n    ],\n    [\n      \"117583640\",\n      1797031260,\n      1797055200\n    ],\n    [\n      \"415954300\",\n      1797031260,\n      1797055200\n    ],\n    [\n      \"63000646\",\n      1797031260,\n      1797055200\n    ]\n  ]\n}\n"
 				}
 			},
 			"totalShards": 10000,
@@ -18619,7 +18655,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "prodschedule4",
+							"variationKey": "prodschedule5",
 							"shards": []
 						}
 					],
@@ -23930,6 +23966,338 @@
 			"totalShards": 10000,
 			"entityId": 143,
 			"allocations": [
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T21:30:00.000Z",
+					"endAt": "2026-12-14T21:40:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 1000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T21:40:00.000Z",
+					"endAt": "2026-12-14T21:50:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 2000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T21:50:00.000Z",
+					"endAt": "2026-12-14T22:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 3000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T22:00:00.000Z",
+					"endAt": "2026-12-14T22:10:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 4000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T22:10:00.000Z",
+					"endAt": "2026-12-14T22:20:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T22:20:00.000Z",
+					"endAt": "2026-12-14T22:30:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 6000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T22:30:00.000Z",
+					"endAt": "2026-12-14T22:40:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 7000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T22:40:00.000Z",
+					"endAt": "2026-12-14T22:50:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 8000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T22:50:00.000Z",
+					"endAt": "2026-12-14T23:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 9000
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-14T23:00:00.000Z",
+					"endAt": "2026-12-29T08:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-219520",
+					"startAt": "2026-12-29T08:00:00.000Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "recap-sponsorship-nudges-219520-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
+									"salt": "recap-sponsorship-nudges-219520-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
 				{
 					"key": "allocation-214680",
 					"startAt": "2026-12-04T01:07:30.844Z",
@@ -31282,7 +31650,7 @@
 			"allocations": [
 				{
 					"key": "allocation-113697",
-					"startAt": "2026-10-28T16:37:40.109Z",
+					"startAt": "2026-12-11T23:43:01.431Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -31308,7 +31676,8 @@
 										"468465221",
 										"731749662",
 										"1478260908",
-										"1470079869"
+										"1470079869",
+										"451978137"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
@@ -31654,7 +32023,7 @@
 			"allocations": [
 				{
 					"key": "allocation-192766",
-					"startAt": "2026-12-08T18:59:24.722Z",
+					"startAt": "2026-12-11T23:55:14.961Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -31667,7 +32036,8 @@
 										"478423395",
 										"132254961",
 										"556796261",
-										"1615388325"
+										"1615388325",
+										"451978137"
 									],
 									"operator": "ONE_OF",
 									"attribute": "user_id"
