@@ -849,6 +849,48 @@
 			"entityId": 143,
 			"allocations": [
 				{
+					"key": "allocation-221232",
+					"startAt": "2026-12-15T23:47:51.980Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": "32.5.0",
+									"operator": "GTE",
+									"attribute": "app_version"
+								}
+							]
+						},
+						{
+							"conditions": [
+								{
+									"value": 32.5,
+									"operator": "GTE",
+									"attribute": "app_version"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "Drop-new-private-callout-221232-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
 					"key": "allocation-199623",
 					"startAt": "2026-11-05T21:14:34.879Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
@@ -5300,7 +5342,7 @@
 				},
 				{
 					"key": "allocation-193169",
-					"startAt": "2026-12-15T18:57:41.669Z",
+					"startAt": "2026-12-15T22:35:24.118Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -5324,7 +5366,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 7500
+											"end": 5000
 										}
 									]
 								}
@@ -5337,7 +5379,7 @@
 									"salt": "bo-vod-stitched-ads-193169-split",
 									"ranges": [
 										{
-											"start": 7500,
+											"start": 5000,
 											"end": 10000
 										}
 									]
@@ -8528,52 +8570,6 @@
 			"totalShards": 10000,
 			"entityId": 143,
 			"allocations": [
-				{
-					"key": "allocation-220405",
-					"startAt": "2026-12-14T23:08:57.437Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"731996864"
-									],
-									"operator": "ONE_OF",
-									"attribute": "user_id"
-								}
-							]
-						},
-						{
-							"conditions": [
-								{
-									"value": [
-										"731996864"
-									],
-									"operator": "ONE_OF",
-									"attribute": "id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "true",
-							"shards": [
-								{
-									"salt": "creator-profile-setup-220405-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
 				{
 					"key": "allocation-213853",
 					"startAt": "2026-12-14T22:02:11.929Z",
@@ -27377,7 +27373,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
@@ -27403,32 +27399,18 @@
 			"entityId": 143,
 			"allocations": [
 				{
-					"key": "allocation-212034",
-					"startAt": "2026-12-01T00:14:28.799Z",
+					"key": "allocation-221213",
+					"startAt": "2026-12-15T23:11:53.359Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "true",
 							"shards": [
 								{
-									"salt": "shouts-dashboard-top-level-nav-212034-split",
+									"salt": "shouts-dashboard-top-level-nav-221213-split",
 									"ranges": [
 										{
 											"start": 0,
-											"end": 5000
-										}
-									]
-								}
-							]
-						},
-						{
-							"variationKey": "false",
-							"shards": [
-								{
-									"salt": "shouts-dashboard-top-level-nav-212034-split",
-									"ranges": [
-										{
-											"start": 5000,
 											"end": 10000
 										}
 									]
@@ -27436,7 +27418,7 @@
 							]
 						}
 					],
-					"doLog": true
+					"doLog": false
 				},
 				{
 					"key": "allocation-205444",
@@ -34703,6 +34685,72 @@
 				}
 			]
 		},
+		"twilight_sub_free_trial_dashboard_earnings": {
+			"key": "twilight_sub_free_trial_dashboard_earnings",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-221163",
+					"startAt": "2026-12-15T21:53:10.272Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"rules": [
+						{
+							"conditions": [
+								{
+									"value": [
+										"1265528788"
+									],
+									"operator": "ONE_OF",
+									"attribute": "user_id"
+								}
+							]
+						}
+					],
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "twilight_sub_free_trial_dashboard_earnings-221163-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
+					"key": "allocation-216797",
+					"startAt": "2026-12-08T22:24:10.337Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"twilight_sub_free_trial_dashboard_search": {
 			"key": "twilight_sub_free_trial_dashboard_search",
 			"enabled": true,
@@ -35953,7 +36001,7 @@
 			"allocations": [
 				{
 					"key": "allocation-220972",
-					"startAt": "2026-12-15T21:09:04.456Z",
+					"startAt": "2026-12-16T00:11:05.566Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
@@ -35964,7 +36012,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 7000
+											"end": 9000
 										}
 									]
 								},
@@ -36015,7 +36063,7 @@
 			"allocations": [
 				{
 					"key": "allocation-220973",
-					"startAt": "2026-12-15T21:09:09.673Z",
+					"startAt": "2026-12-16T00:11:11.998Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
@@ -36026,7 +36074,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 7000
+											"end": 9000
 										}
 									]
 								},
@@ -36050,7 +36098,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "true",
+							"variationKey": "false",
 							"shards": []
 						}
 					],
