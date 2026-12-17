@@ -255,7 +255,7 @@
 			"allocations": [
 				{
 					"key": "allocation-215242",
-					"startAt": "2026-12-16T17:58:09.863Z",
+					"startAt": "2026-12-17T00:08:39.848Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -266,8 +266,7 @@
 										"1312875698",
 										"934774979",
 										"451839386",
-										"43516774",
-										"232889822"
+										"43516774"
 									],
 									"operator": "ONE_OF",
 									"attribute": "id"
@@ -2126,6 +2125,127 @@
 					"splits": [
 						{
 							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
+		"Recommended-Follows-Client-Follow-Nudge-D": {
+			"key": "Recommended-Follows-Client-Follow-Nudge-D",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"control": {
+					"key": "control",
+					"value": "control"
+				},
+				"treatment": {
+					"key": "treatment",
+					"value": "treatment"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-217950-holdout-gondor-notification-holdout-h2-2026",
+					"startAt": "2026-12-16T21:31:14.844Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "Recommended-Follows-Client-Follow-Nudge-D-217950-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								},
+								{
+									"salt": "gondor-notification-holdout-h2-2026-holdout-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 1000
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "Recommended-Follows-Client-Follow-Nudge-D-217950-split",
+									"ranges": [
+										{
+											"start": 5000,
+											"end": 10000
+										}
+									]
+								},
+								{
+									"salt": "gondor-notification-holdout-h2-2026-holdout-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 1000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
+					"key": "allocation-217950",
+					"startAt": "2026-12-16T21:31:14.844Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
+							"shards": [
+								{
+									"salt": "Recommended-Follows-Client-Follow-Nudge-D-217950-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								}
+							]
+						},
+						{
+							"variationKey": "treatment",
+							"shards": [
+								{
+									"salt": "Recommended-Follows-Client-Follow-Nudge-D-217950-split",
+									"ranges": [
+										{
+											"start": 5000,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": true
+				},
+				{
+					"key": "allocation-217943",
+					"startAt": "2026-12-10T14:10:11.004Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "control",
 							"shards": []
 						}
 					],
@@ -7379,6 +7499,28 @@
 			"totalShards": 10000,
 			"entityId": 144,
 			"allocations": [
+				{
+					"key": "allocation-226204",
+					"startAt": "2026-12-16T21:58:00.452Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": [
+								{
+									"salt": "clip-watch-duration-tracking-226204-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
 				{
 					"key": "allocation-216171",
 					"startAt": "2026-12-08T03:15:44.672Z",
@@ -19151,21 +19293,12 @@
 				},
 				{
 					"key": "allocation-221172-holdout-viewer-progression-2026",
-					"startAt": "2026-12-16T19:29:32.248Z",
+					"startAt": "2026-12-16T20:57:12.822Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "false",
 							"shards": [
-								{
-									"salt": "notification-streak-callout-221172-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 5000
-										}
-									]
-								},
 								{
 									"salt": "notification-streak-callout-221172-split",
 									"ranges": [
@@ -19189,15 +19322,6 @@
 						{
 							"variationKey": "false",
 							"shards": [
-								{
-									"salt": "notification-streak-callout-221172-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 5000
-										}
-									]
-								},
 								{
 									"salt": "notification-streak-callout-221172-split",
 									"ranges": [
@@ -19223,21 +19347,12 @@
 				},
 				{
 					"key": "allocation-221172",
-					"startAt": "2026-12-16T19:29:32.248Z",
+					"startAt": "2026-12-16T20:57:12.822Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "true",
 							"shards": [
-								{
-									"salt": "notification-streak-callout-221172-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 5000
-										}
-									]
-								},
 								{
 									"salt": "notification-streak-callout-221172-split",
 									"ranges": [
@@ -19252,15 +19367,6 @@
 						{
 							"variationKey": "false",
 							"shards": [
-								{
-									"salt": "notification-streak-callout-221172-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 5000
-										}
-									]
-								},
 								{
 									"salt": "notification-streak-callout-221172-split",
 									"ranges": [
@@ -27702,6 +27808,37 @@
 				}
 			]
 		},
+		"shouts-no-longer-ocp": {
+			"key": "shouts-no-longer-ocp",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-226262",
+					"startAt": "2026-12-17T00:08:33.353Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"shouts-ocp-creator": {
 			"key": "shouts-ocp-creator",
 			"enabled": true,
@@ -28013,7 +28150,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
