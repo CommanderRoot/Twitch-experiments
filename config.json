@@ -22191,6 +22191,37 @@
 				}
 			]
 		},
+		"pinata_art_theme_web": {
+			"key": "pinata_art_theme_web",
+			"enabled": true,
+			"variationType": "STRING",
+			"variations": {
+				"default": {
+					"key": "default",
+					"value": "default"
+				},
+				"holiday": {
+					"key": "holiday",
+					"value": "holiday"
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 145,
+			"allocations": [
+				{
+					"key": "allocation-226731",
+					"startAt": "2026-12-17T16:37:29.155Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "holiday",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"pinata_badges_2026_web": {
 			"key": "pinata_badges_2026_web",
 			"enabled": true,
