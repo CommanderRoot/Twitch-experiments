@@ -867,6 +867,37 @@
 				}
 			]
 		},
+		"Drop-New-Callout-Web": {
+			"key": "Drop-New-Callout-Web",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-222986",
+					"startAt": "2026-12-16T18:22:02.692Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"Drop-new-private-callout": {
 			"key": "Drop-new-private-callout",
 			"enabled": true,
