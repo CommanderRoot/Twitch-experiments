@@ -11640,7 +11640,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
@@ -28327,6 +28327,37 @@
 				}
 			]
 		},
+		"shouts-reactions-less-risk": {
+			"key": "shouts-reactions-less-risk",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 143,
+			"allocations": [
+				{
+					"key": "allocation-227426",
+					"startAt": "2026-12-18T17:55:03.201Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "true",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"shouts-regulars-copy": {
 			"key": "shouts-regulars-copy",
 			"enabled": true,
@@ -34855,7 +34886,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
@@ -36478,6 +36509,28 @@
 			"entityId": 144,
 			"allocations": [
 				{
+					"key": "allocation-227386",
+					"startAt": "2026-12-18T17:49:57.044Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "treatment",
+							"shards": [
+								{
+									"salt": "web-clips-feed-logged-out-227386-split",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 10000
+										}
+									]
+								}
+							]
+						}
+					],
+					"doLog": false
+				},
+				{
 					"key": "allocation-220798",
 					"startAt": "2026-12-15T16:19:21.989Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
@@ -36510,21 +36563,12 @@
 			"allocations": [
 				{
 					"key": "allocation-220805",
-					"startAt": "2026-12-15T16:21:34.079Z",
+					"startAt": "2026-12-18T17:47:03.309Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "creator",
 							"shards": [
-								{
-									"salt": "web-clips-feed-logged-out-source-220805-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 0
-										}
-									]
-								},
 								{
 									"salt": "web-clips-feed-logged-out-source-220805-split",
 									"ranges": [
@@ -36539,15 +36583,6 @@
 						{
 							"variationKey": "category",
 							"shards": [
-								{
-									"salt": "web-clips-feed-logged-out-source-220805-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 0
-										}
-									]
-								},
 								{
 									"salt": "web-clips-feed-logged-out-source-220805-split",
 									"ranges": [
