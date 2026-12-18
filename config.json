@@ -5561,7 +5561,7 @@
 				},
 				{
 					"key": "allocation-193169",
-					"startAt": "2026-12-17T23:06:08.762Z",
+					"startAt": "2026-12-18T02:46:49.915Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -5581,6 +5581,15 @@
 							"variationKey": "control",
 							"shards": [
 								{
+									"salt": "bo-vod-stitched-ads-193169-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
+								{
 									"salt": "bo-vod-stitched-ads-193169-split",
 									"ranges": [
 										{
@@ -5594,6 +5603,15 @@
 						{
 							"variationKey": "stitch_8m",
 							"shards": [
+								{
+									"salt": "bo-vod-stitched-ads-193169-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
 								{
 									"salt": "bo-vod-stitched-ads-193169-split",
 									"ranges": [
