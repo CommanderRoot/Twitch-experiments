@@ -1567,107 +1567,6 @@
 				}
 			]
 		},
-		"Hype-Train-GTA-VI-Theme": {
-			"key": "Hype-Train-GTA-VI-Theme",
-			"enabled": true,
-			"variationType": "BOOLEAN",
-			"variations": {
-				"true": {
-					"key": "true",
-					"value": true
-				},
-				"false": {
-					"key": "false",
-					"value": false
-				}
-			},
-			"totalShards": 10000,
-			"entityId": 144,
-			"allocations": [
-				{
-					"key": "allocation-203639",
-					"startAt": "2026-11-13T06:28:11.687Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"1295227503",
-										"1383306683"
-									],
-									"operator": "ONE_OF",
-									"attribute": "user_id"
-								}
-							]
-						},
-						{
-							"conditions": [
-								{
-									"value": [
-										"1295227503",
-										"1383306683"
-									],
-									"operator": "ONE_OF",
-									"attribute": "id"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "true",
-							"shards": [
-								{
-									"salt": "Hype-Train-GTA-VI-Theme-203639-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
-					"key": "allocation-206178",
-					"startAt": "2026-11-18T10:55:00.000Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"splits": [
-						{
-							"variationKey": "true",
-							"shards": [
-								{
-									"salt": "Hype-Train-GTA-VI-Theme-206178-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
-					"key": "allocation-198687",
-					"startAt": "2026-11-05T04:46:46.190Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"splits": [
-						{
-							"variationKey": "false",
-							"shards": []
-						}
-					],
-					"doLog": false
-				}
-			]
-		},
 		"Luna-Game-Shelf": {
 			"key": "Luna-Game-Shelf",
 			"enabled": true,
@@ -15983,7 +15882,7 @@
 			"allocations": [
 				{
 					"key": "allocation-45890",
-					"startAt": "2026-12-16T18:02:02.679Z",
+					"startAt": "2026-12-18T19:24:05.556Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -16007,7 +15906,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 5000
+											"end": 9999
 										}
 									]
 								}
@@ -16020,7 +15919,7 @@
 									"salt": "ivs-player-core-distribution-45890-split",
 									"ranges": [
 										{
-											"start": 5000,
+											"start": 9999,
 											"end": 10000
 										}
 									]
@@ -16144,7 +16043,7 @@
 			"allocations": [
 				{
 					"key": "allocation-48233",
-					"startAt": "2026-12-17T22:19:17.611Z",
+					"startAt": "2026-12-18T19:25:17.833Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
@@ -16155,7 +16054,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 500
+											"end": 5000
 										}
 									]
 								}
@@ -16168,7 +16067,7 @@
 									"salt": "ivs-web-broadcast-distribution-48233-split",
 									"ranges": [
 										{
-											"start": 500,
+											"start": 5000,
 											"end": 10000
 										}
 									]
@@ -23009,108 +22908,6 @@
 				}
 			]
 		},
-		"portrait-clip-grid": {
-			"key": "portrait-clip-grid",
-			"enabled": true,
-			"variationType": "STRING",
-			"variations": {
-				"control": {
-					"key": "control",
-					"value": "control"
-				},
-				"treatment": {
-					"key": "treatment",
-					"value": "treatment"
-				}
-			},
-			"totalShards": 10000,
-			"entityId": 143,
-			"allocations": [
-				{
-					"key": "allocation-210711",
-					"startAt": "2026-11-25T19:34:05.166Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"rules": [
-						{
-							"conditions": [
-								{
-									"value": [
-										"true"
-									],
-									"operator": "ONE_OF",
-									"attribute": "staff"
-								}
-							]
-						}
-					],
-					"splits": [
-						{
-							"variationKey": "treatment",
-							"shards": [
-								{
-									"salt": "portrait-clip-grid-210711-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": false
-				},
-				{
-					"key": "allocation-214685",
-					"startAt": "2026-12-07T20:29:39.669Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"splits": [
-						{
-							"variationKey": "control",
-							"shards": [
-								{
-									"salt": "portrait-clip-grid-214685-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 5000
-										}
-									]
-								}
-							]
-						},
-						{
-							"variationKey": "treatment",
-							"shards": [
-								{
-									"salt": "portrait-clip-grid-214685-split",
-									"ranges": [
-										{
-											"start": 5000,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": true
-				},
-				{
-					"key": "allocation-207142",
-					"startAt": "2026-11-18T23:43:07.287Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"splits": [
-						{
-							"variationKey": "control",
-							"shards": []
-						}
-					],
-					"doLog": false
-				}
-			]
-		},
 		"pre-affiliate-2fa-skip": {
 			"key": "pre-affiliate-2fa-skip",
 			"enabled": true,
@@ -27156,7 +26953,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "treatment",
+							"variationKey": "control",
 							"shards": []
 						}
 					],
@@ -28389,6 +28186,37 @@
 				}
 			]
 		},
+		"shouts-subscriber-audiences": {
+			"key": "shouts-subscriber-audiences",
+			"enabled": true,
+			"variationType": "BOOLEAN",
+			"variations": {
+				"true": {
+					"key": "true",
+					"value": true
+				},
+				"false": {
+					"key": "false",
+					"value": false
+				}
+			},
+			"totalShards": 10000,
+			"entityId": 145,
+			"allocations": [
+				{
+					"key": "allocation-227489",
+					"startAt": "2026-12-18T19:53:48.760Z",
+					"endAt": "9999-12-31T00:00:00.000Z",
+					"splits": [
+						{
+							"variationKey": "false",
+							"shards": []
+						}
+					],
+					"doLog": false
+				}
+			]
+		},
 		"shouts-upcapped-r-and-m": {
 			"key": "shouts-upcapped-r-and-m",
 			"enabled": true,
@@ -28798,7 +28626,7 @@
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
-							"variationKey": "false",
+							"variationKey": "true",
 							"shards": []
 						}
 					],
@@ -35877,15 +35705,15 @@
 					"doLog": false
 				},
 				{
-					"key": "allocation-155254",
-					"startAt": "2026-08-20T20:09:14.241Z",
+					"key": "allocation-227448",
+					"startAt": "2026-12-18T18:57:35.975Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "control",
 							"shards": [
 								{
-									"salt": "wallet-add-payment-method-155254-split",
+									"salt": "wallet-add-payment-method-227448-split",
 									"ranges": [
 										{
 											"start": 0,
@@ -35899,7 +35727,7 @@
 							"variationKey": "Variant 1",
 							"shards": [
 								{
-									"salt": "wallet-add-payment-method-155254-split",
+									"salt": "wallet-add-payment-method-227448-split",
 									"ranges": [
 										{
 											"start": 5000,
@@ -35919,91 +35747,6 @@
 					"splits": [
 						{
 							"variationKey": "control",
-							"shards": []
-						}
-					],
-					"doLog": false
-				}
-			]
-		},
-		"wallet-page-redesign": {
-			"key": "wallet-page-redesign",
-			"enabled": true,
-			"variationType": "STRING",
-			"variations": {
-				"control": {
-					"key": "control",
-					"value": "control"
-				},
-				"treatment": {
-					"key": "treatment",
-					"value": "treatment"
-				}
-			},
-			"totalShards": 10000,
-			"entityId": 143,
-			"allocations": [
-				{
-					"key": "allocation-149992",
-					"startAt": "2026-08-04T21:16:25.038Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"splits": [
-						{
-							"variationKey": "control",
-							"shards": [
-								{
-									"salt": "wallet-page-redesign-149992-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 0
-										}
-									]
-								},
-								{
-									"salt": "wallet-page-redesign-149992-split",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 5000
-										}
-									]
-								}
-							]
-						},
-						{
-							"variationKey": "treatment",
-							"shards": [
-								{
-									"salt": "wallet-page-redesign-149992-traffic",
-									"ranges": [
-										{
-											"start": 0,
-											"end": 0
-										}
-									]
-								},
-								{
-									"salt": "wallet-page-redesign-149992-split",
-									"ranges": [
-										{
-											"start": 5000,
-											"end": 10000
-										}
-									]
-								}
-							]
-						}
-					],
-					"doLog": true
-				},
-				{
-					"key": "allocation-149989",
-					"startAt": "2026-07-29T18:13:58.011Z",
-					"endAt": "9999-12-31T00:00:00.000Z",
-					"splits": [
-						{
-							"variationKey": "treatment",
 							"shards": []
 						}
 					],
