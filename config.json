@@ -5561,7 +5561,7 @@
 				},
 				{
 					"key": "allocation-193169",
-					"startAt": "2026-12-17T21:42:57.081Z",
+					"startAt": "2026-12-17T23:06:08.762Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"rules": [
 						{
@@ -5585,7 +5585,7 @@
 									"ranges": [
 										{
 											"start": 0,
-											"end": 2500
+											"end": 1000
 										}
 									]
 								}
@@ -5598,7 +5598,7 @@
 									"salt": "bo-vod-stitched-ads-193169-split",
 									"ranges": [
 										{
-											"start": 2500,
+											"start": 1000,
 											"end": 10000
 										}
 									]
@@ -21368,12 +21368,21 @@
 			"allocations": [
 				{
 					"key": "allocation-174262",
-					"startAt": "2026-10-26T09:10:42.336Z",
+					"startAt": "2026-12-18T01:40:56.473Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "control",
 							"shards": [
+								{
+									"salt": "parco-signup-web-exp-174262-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								},
 								{
 									"salt": "parco-signup-web-exp-174262-split",
 									"ranges": [
@@ -21388,6 +21397,15 @@
 						{
 							"variationKey": "treatment",
 							"shards": [
+								{
+									"salt": "parco-signup-web-exp-174262-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 5000
+										}
+									]
+								},
 								{
 									"salt": "parco-signup-web-exp-174262-split",
 									"ranges": [
