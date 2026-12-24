@@ -294,12 +294,21 @@
 				},
 				{
 					"key": "allocation-221925",
-					"startAt": "2026-12-16T17:46:48.113Z",
+					"startAt": "2026-12-24T07:52:24.330Z",
 					"endAt": "9999-12-31T00:00:00.000Z",
 					"splits": [
 						{
 							"variationKey": "control",
 							"shards": [
+								{
+									"salt": "Bits-for-Prime-221925-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
 								{
 									"salt": "Bits-for-Prime-221925-split",
 									"ranges": [
@@ -314,6 +323,15 @@
 						{
 							"variationKey": "treatment",
 							"shards": [
+								{
+									"salt": "Bits-for-Prime-221925-traffic",
+									"ranges": [
+										{
+											"start": 0,
+											"end": 0
+										}
+									]
+								},
 								{
 									"salt": "Bits-for-Prime-221925-split",
 									"ranges": [
